@@ -114,7 +114,9 @@ while True:
     sleep(1)
 ```
 ## OUTPUT :
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/d97462f3-348f-4d7b-9040-d8df03d95162" />
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/8e4925fd-60fb-4726-83ab-195ea52acdae" />
+
 
 
 ## RESULT :
